@@ -6,6 +6,7 @@ const NAV = [
   ["/#documents", "Documents"],
   ["/#pdf", "PDF"],
   ["/#images", "Images"],
+  ["/guides", "Guides"],
 ] as const;
 
 export function SiteFrame({ children }: { children: ReactNode }) {
@@ -45,6 +46,9 @@ export function SiteFrame({ children }: { children: ReactNode }) {
             </Link>
             <Link to="/terms" className="font-medium text-ink">
               Terms
+            </Link>
+            <Link to="/guides" className="font-medium text-ink">
+              Guides
             </Link>
             <Link to="/contact" className="font-medium text-ink">
               Contact

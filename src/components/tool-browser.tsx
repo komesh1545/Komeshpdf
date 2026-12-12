@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Search, ShieldCheck } from "lucide-react";
+import { AdSlot } from "@/components/ad-slot";
 import { buttonClass } from "@/components/button";
 import { ToolIcon } from "@/components/tool-icon";
 import { getTool, matchTools, TOOLS, type Tool } from "@/lib/catalog";
@@ -82,6 +83,8 @@ export function ToolBrowser() {
           <p className="mt-1 text-sm text-muted">Reorder pages, compress, or move between PDF and Word.</p>
         </li>
       </ul>
+
+      <AdSlot placement="home" />
 
       <div className="mt-10">
         <label className="block text-sm font-medium">

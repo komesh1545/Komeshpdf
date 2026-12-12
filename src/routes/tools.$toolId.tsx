@@ -1,10 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { AdSlot } from "@/components/ad-slot";
 import { ImageWorkspace } from "@/components/image-workspace";
 import { OfficeWorkspace } from "@/components/office-workspace";
 import { PdfEditor } from "@/components/pdf-editor";
 import { PdfQuick } from "@/components/pdf-quick";
 import { SiteFrame } from "@/components/site-frame";
 import { ToolIcon } from "@/components/tool-icon";
+import { ToolInfo } from "@/components/tool-info";
 import { getTool, relatedTools } from "@/lib/catalog";
 
 export const Route = createFileRoute("/tools/$toolId")({
@@ -49,6 +51,8 @@ function ToolPage() {
           {tool.kind === "editor" ? <PdfEditor /> : null}
           {tool.kind === "office" ? <OfficeWorkspace tool={tool} /> : null}
         </div>
+        <ToolInfo tool={tool} />
+        <AdSlot placement="tool" />
         <div className="mt-12">
           <h2 className="font-display text-xl font-semibold">More {tool.category.toLowerCase()} tools</h2>
           <div className="mt-3 grid gap-3 sm:grid-cols-3">
