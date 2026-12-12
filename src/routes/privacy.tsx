@@ -18,6 +18,16 @@ function Privacy() {
         host can. It does not receive the contents of your PDF or photo.
       </p>
       <p>The typefaces are part of the app, so opening a tool does not send your files to a font service.</p>
+      <h2 className="font-display pt-4 text-2xl font-semibold">Cookies and advertising</h2>
+      <p>
+        Komeshpdf may show advertising through Google AdSense. Google and its partners may use cookies to serve ads
+        based on your visits to this and other websites. You can opt out of personalised advertising in Google Ads
+        Settings, and you can block or delete cookies in your browser settings at any time.
+      </p>
+      <p>
+        Advertising cookies never receive the contents of your files. Your PDFs and photos are still processed only
+        in your browser and are not uploaded.
+      </p>
     </InfoPage>
   );
 }
