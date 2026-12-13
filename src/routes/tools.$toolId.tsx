@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { AdSlot } from "@/components/ad-slot";
 import { ImageWorkspace } from "@/components/image-workspace";
 import { OfficeWorkspace } from "@/components/office-workspace";
@@ -10,6 +10,9 @@ import { ToolInfo } from "@/components/tool-info";
 import { getTool, relatedTools } from "@/lib/catalog";
 
 export const Route = createFileRoute("/tools/$toolId")({
+  beforeLoad: ({ params }) => {
+    if (!getTool(params.toolId)) throw notFound();
+  },
   head: ({ params }) => {
     const tool = getTool(params.toolId);
     return {
@@ -20,23 +23,26 @@ export const Route = createFileRoute("/tools/$toolId")({
     };
   },
   component: ToolPage,
+  notFoundComponent: ToolNotFound,
 });
+
+function ToolNotFound() {
+  return (
+    <SiteFrame>
+      <div className="pt-16">
+        <h1 className="font-display text-3xl font-semibold">That tool is not on Komeshpdf.</h1>
+        <Link to="/" className="mt-4 inline-flex h-11 items-center font-semibold text-primary">
+          Back to all tools
+        </Link>
+      </div>
+    </SiteFrame>
+  );
+}
 
 function ToolPage() {
   const { toolId } = Route.useParams();
   const tool = getTool(toolId);
-  if (!tool) {
-    return (
-      <SiteFrame>
-        <div className="pt-16">
-          <h1 className="font-display text-3xl font-semibold">That tool is not on Komeshpdf.</h1>
-          <Link to="/" className="mt-4 inline-flex h-11 items-center font-semibold text-primary">
-            Back to all tools
-          </Link>
-        </div>
-      </SiteFrame>
-    );
-  }
+  if (!tool) return <ToolNotFound />;
   const related = relatedTools(tool);
   return (
     <SiteFrame>

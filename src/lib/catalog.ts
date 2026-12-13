@@ -128,7 +128,7 @@ export const TOOLS: Tool[] = [
   photo("aadhaar-photo", "Aadhaar-style photo", "35 × 45 mm at 300 dpi. Centres usually take this themselves.", "id", 413, 531, 100, undefined, "aadhar uidai"),
   photo("voter-id-photo", "Voter ID photo", "Portrait used on many Form 6 uploads.", "landmark", 413, 531, 50, undefined, "epic voter nvsp election card"),
   photo("ssc-photo", "SSC exam photo", "Often 3.5 × 4.5 cm and 20–50 KB.", "graduation", 413, 531, 50, 20, "ssc cgl chsl"),
-  photo("upsc-photo", "UPSC photo", "Many UPSC forms ask for 350 × 350, about 20–300 KB.", "graduation", 350, 350, 200, 20, "upsc cse ias"),
+  photo("upsc-photo", "UPSC photo", "Many UPSC forms ask for 350 × 350, about 20–200 KB.", "graduation", 350, 350, 200, 20, "upsc cse ias"),
   photo("ibps-photo", "IBPS exam photo", "Often 200 × 230 pixels and 20–50 KB.", "landmark", 200, 230, 50, 20, "ibps bank po clerk"),
   photo("railway-photo", "Railway exam photo", "RRB-style 3.5 × 4.5 cm portrait.", "train", 413, 531, 50, 20, "rrb rrc ntpc railway"),
   photo("tnpsc-photo", "TNPSC photo", "A 3.5 × 4.5 cm JPEG used on many TNPSC forms.", "graduation", 413, 531, 50, undefined, "tnpsc group"),
