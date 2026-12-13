@@ -22,6 +22,10 @@ export const Route = createRootRoute({
           "Resize Indian document photos and edit, compress, and convert PDFs in your browser. Files stay on your device.",
       },
       { name: "theme-color", content: "#f4f0e6" },
+      {
+        name: "google-site-verification",
+        content: "69BcYKGpT8Oz7plGkumH2fG0NV3PSJPseLcx8bbyuZ4",
+      },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
