@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
 import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
@@ -21,7 +22,11 @@ export const Route = createRootRoute({
         content:
           "Resize Indian document photos and edit, compress, and convert PDFs in your browser. Files stay on your device.",
       },
-      { name: "theme-color", content: "#f4f0e6" },
+      { name: "theme-color", content: "#0e6b54" },
+      { name: "mobile-web-app-capable", content: "yes" },
+      { name: "apple-mobile-web-app-capable", content: "yes" },
+      { name: "apple-mobile-web-app-title", content: APP_NAME },
+      { name: "apple-mobile-web-app-status-bar-style", content: "default" },
       {
         name: "google-site-verification",
         content: "69BcYKGpT8Oz7plGkumH2fG0NV3PSJPseLcx8bbyuZ4",
@@ -30,11 +35,23 @@ export const Route = createRootRoute({
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
       { rel: "stylesheet", href: appCss },
-      { rel: "manifest", href: "/__grok/manifest.webmanifest" },
-      { rel: "apple-touch-icon", href: "/__grok/icon-180.png" },
+      { rel: "manifest", href: "/manifest.webmanifest" },
+      { rel: "apple-touch-icon", href: "/icons/icon.svg" },
     ],
   }),
-  component: () => (
+  component: RootComponent,
+});
+
+function RootComponent() {
+  useEffect(() => {
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/sw.js").catch(() => {
+        // The site works without the worker; it only adds offline support.
+      });
+    }
+  }, []);
+
+  return (
     <html lang="en-IN" suppressHydrationWarning>
       <head>
         <HeadContent />
@@ -47,5 +64,5 @@ export const Route = createRootRoute({
         <Scripts />
       </body>
     </html>
-  ),
-});
+  );
+}

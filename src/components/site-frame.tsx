@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { FileText } from "lucide-react";
+import { InstallAppButton } from "@/components/install-app";
 
 const NAV = [
   ["/#documents", "Documents"],
@@ -30,6 +31,7 @@ export function SiteFrame({ children }: { children: ReactNode }) {
                 {label}
               </a>
             ))}
+            <InstallAppButton />
           </nav>
         </div>
       </header>
