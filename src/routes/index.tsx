@@ -5,7 +5,7 @@ import { ToolBrowser } from "@/components/tool-browser";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Komeshpdf — Indian document photos and PDF tools" },
+      { title: "43pdf — Indian document photos and PDF tools" },
       {
         name: "description",
         content:

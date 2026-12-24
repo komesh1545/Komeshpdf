@@ -9,8 +9,8 @@ export const Route = createFileRoute("/guides/$guideId")({
     const guide = getGuide(params.guideId);
     return {
       meta: [
-        { title: guide ? `${guide.title} · Komeshpdf` : "Guides · Komeshpdf" },
-        { name: "description", content: guide?.description ?? "Komeshpdf guides." },
+        { title: guide ? `${guide.title} · 43pdf` : "Guides · 43pdf" },
+        { name: "description", content: guide?.description ?? "43pdf guides." },
       ],
     };
   },
@@ -24,7 +24,7 @@ function GuidePage() {
     return (
       <SiteFrame>
         <div className="pt-16">
-          <h1 className="font-display text-3xl font-semibold">That guide is not on Komeshpdf.</h1>
+          <h1 className="font-display text-3xl font-semibold">That guide is not on 43pdf.</h1>
           <Link to="/guides" className="mt-4 inline-flex h-11 items-center font-semibold text-primary">
             Back to all guides
           </Link>

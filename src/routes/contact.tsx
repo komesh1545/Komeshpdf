@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { InfoPage } from "@/components/site-frame";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({ meta: [{ title: "Contact · Komeshpdf" }] }),
+  head: () => ({ meta: [{ title: "Contact · 43pdf" }] }),
   component: Contact,
 });
 
@@ -17,7 +17,7 @@ function Contact() {
         and we will get back to you.
       </p>
       <p>
-        Komeshpdf does not keep an account, and your files are processed in your browser — please do not email us your
+        43pdf does not keep an account, and your files are processed in your browser — please do not email us your
         documents or photos. If a form rejected a file, compare the pixel size and KB limit on that form with the
         preset, then run it again from Document photo studio with the numbers the notice prints.
       </p>

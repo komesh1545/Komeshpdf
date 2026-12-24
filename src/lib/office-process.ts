@@ -218,7 +218,7 @@ export async function wordToPdf(
     const page = doc.addPage([595.28, 841.89]);
     page.drawImage(img, { x: 0, y: 0, width: 595.28, height: 841.89 });
   }
-  doc.setCreator("Komeshpdf");
+  doc.setCreator("43pdf");
   doc.setTitle(file.name.replace(/\.[^.]+$/, ""));
   const bytes = await doc.save();
   return { bytes, pageCount: pages.length, skippedPictures };
@@ -272,7 +272,7 @@ export async function pdfToWord(data: ArrayBuffer, onProgress?: (message: string
     }
     if (!children.length) throw new Error("That PDF has no pages.");
     const doc = new Document({
-      creator: "Komeshpdf",
+      creator: "43pdf",
       title: "PDF conversion",
       sections: [{ children }],
     });

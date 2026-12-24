@@ -5,7 +5,7 @@ import { GUIDES } from "@/lib/guides";
 export const Route = createFileRoute("/guides/")({
   head: () => ({
     meta: [
-      { title: "Guides · Komeshpdf" },
+      { title: "Guides · 43pdf" },
       {
         name: "description",
         content:
@@ -23,7 +23,7 @@ function GuidesIndex() {
         <h1 className="font-display text-4xl font-semibold">Guides</h1>
         <p className="mt-3 max-w-2xl">
           Simple step-by-step help for the uploads that usually get rejected: photo sizes, signature scans and PDF
-          file limits. Every guide uses a free Komeshpdf tool, and your files stay on your device.
+          file limits. Every guide uses a free 43pdf tool, and your files stay on your device.
         </p>
         <div className="mt-8 grid gap-3 sm:grid-cols-2">
           {GUIDES.map((guide) => (

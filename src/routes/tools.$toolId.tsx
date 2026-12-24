@@ -17,8 +17,8 @@ export const Route = createFileRoute("/tools/$toolId")({
     const tool = getTool(params.toolId);
     return {
       meta: [
-        { title: tool ? `${tool.name} · Komeshpdf` : "Komeshpdf" },
-        { name: "description", content: tool?.blurb ?? "Komeshpdf document and PDF tools." },
+        { title: tool ? `${tool.name} · 43pdf` : "43pdf" },
+        { name: "description", content: tool?.blurb ?? "43pdf document and PDF tools." },
       ],
     };
   },
@@ -30,7 +30,7 @@ function ToolNotFound() {
   return (
     <SiteFrame>
       <div className="pt-16">
-        <h1 className="font-display text-3xl font-semibold">That tool is not on Komeshpdf.</h1>
+        <h1 className="font-display text-3xl font-semibold">That tool is not on 43pdf.</h1>
         <Link to="/" className="mt-4 inline-flex h-11 items-center font-semibold text-primary">
           Back to all tools
         </Link>

@@ -15,12 +15,12 @@ export const GUIDES: Guide[] = [
     slug: "compress-pdf-without-losing-readability",
     title: "How to compress a PDF without losing readability",
     description:
-      "Shrink a large PDF for an online form upload while keeping the pages clear enough to read, using the free Komeshpdf Compress PDF tool.",
+      "Shrink a large PDF for an online form upload while keeping the pages clear enough to read, using the free 43pdf Compress PDF tool.",
     toolId: "compress-pdf",
     toolLabel: "Open Compress PDF",
     intro: [
       "Many Indian application portals reject a PDF simply because the file is too big. A scanned certificate or marksheet can easily be several MB, while the form may accept only a few hundred KB. Compressing the PDF makes it smaller, but pushing compression too far can make small text blurry and unreadable.",
-      "Komeshpdf compresses in your browser by redrawing each page as a picture. Your file is not uploaded to a server, so marksheets and ID documents stay on your phone or computer.",
+      "43pdf compresses in your browser by redrawing each page as a picture. Your file is not uploaded to a server, so marksheets and ID documents stay on your phone or computer.",
     ],
     steps: [
       "Open the Compress PDF tool and choose your PDF file.",
@@ -58,7 +58,7 @@ export const GUIDES: Guide[] = [
     toolLabel: "Open PAN card photo",
     intro: [
       "PAN card applications are often rejected for a simple reason: the photograph is the wrong size. Many PAN uploads ask for a photo of about 2.5 × 3.5 cm, which works out to roughly 197 × 276 pixels, with a file size under 50 KB.",
-      "Instead of guessing with a gallery editor, use the PAN card photo preset on Komeshpdf. It crops and compresses your photo to that size in your browser, without uploading it anywhere.",
+      "Instead of guessing with a gallery editor, use the PAN card photo preset on 43pdf. It crops and compresses your photo to that size in your browser, without uploading it anywhere.",
     ],
     steps: [
       "Take a clear photo against a plain, light wall. Face the camera, keep your head and shoulders in frame, and avoid shadows on your face.",
@@ -82,7 +82,7 @@ export const GUIDES: Guide[] = [
         a: "Yes, if it is clear, front-facing and taken against a plain background. A photo taken by someone else usually looks straighter.",
       },
       {
-        q: "Does Komeshpdf store my photo?",
+        q: "Does 43pdf store my photo?",
         a: "No. Resizing happens in your browser and the photo stays on your device.",
       },
     ],
@@ -96,7 +96,7 @@ export const GUIDES: Guide[] = [
     toolLabel: "Open Merge PDF",
     intro: [
       "Application forms often want one single PDF, but your documents sit in separate files — a marksheet here, a certificate there, an ID proof somewhere else. Merging joins them into one PDF in the order you choose.",
-      "You do not need to install an app or upload your documents to a random website. The Komeshpdf Merge PDF tool works in your mobile browser and keeps every file on your phone.",
+      "You do not need to install an app or upload your documents to a random website. The 43pdf Merge PDF tool works in your mobile browser and keeps every file on your phone.",
     ],
     steps: [
       "Open the Merge PDF tool on your phone.",
@@ -134,7 +134,7 @@ export const GUIDES: Guide[] = [
     toolLabel: "Open Word to PDF",
     intro: [
       "A Word file can look different on every device — fonts change, lines move, and tables break. A PDF fixes the layout, which is why colleges, offices and application portals usually ask for PDF.",
-      "The Komeshpdf Word to PDF tool turns a .docx or plain text file into an A4 PDF in your browser. Nothing is uploaded, so resumes and assignments stay private.",
+      "The 43pdf Word to PDF tool turns a .docx or plain text file into an A4 PDF in your browser. Nothing is uploaded, so resumes and assignments stay private.",
     ],
     steps: [
       "Finish your document in Word and save it as .docx.",
@@ -172,12 +172,12 @@ export const GUIDES: Guide[] = [
     toolLabel: "Open Document photo studio",
     intro: [
       "Every exam season, thousands of applications get stuck at the photo upload step. The photo is too big, the background is busy, or the face is too small in the frame. Most of these problems are easy to avoid with a two-minute checklist.",
-      "Komeshpdf has presets for SSC, UPSC, IBPS, railway, TNPSC, NEET, JEE, GATE, CLAT, CAT and NDA photos, plus a studio where you can type any size your notice prints.",
+      "43pdf has presets for SSC, UPSC, IBPS, railway, TNPSC, NEET, JEE, GATE, CLAT, CAT and NDA photos, plus a studio where you can type any size your notice prints.",
     ],
     steps: [
       "Read your exam notice first. Note the photo size in pixels or centimetres and the KB range, for example 20–50 KB.",
       "Stand against a plain light wall in daylight. Keep your face straight, eyes open, and head and shoulders visible.",
-      "Open your exam's preset on Komeshpdf, or Document photo studio if your exam is not listed.",
+      "Open your exam's preset on 43pdf, or Document photo studio if your exam is not listed.",
       "Choose the photo, check the preview crop, and download the resized JPEG.",
       "Upload it on the exam portal well before the last day, so a rejection still leaves time to fix it.",
     ],
@@ -210,7 +210,7 @@ export const GUIDES: Guide[] = [
     toolLabel: "Open TNPSC photo",
     intro: [
       "TNPSC applications ask for a passport-style photograph, commonly 3.5 × 4.5 cm. On screen that is about 413 × 531 pixels, and many TNPSC uploads keep the file under 50 KB. A normal phone photo is far bigger than that, so it must be resized before upload.",
-      "The Komeshpdf TNPSC photo preset does the crop and compression for you, in your browser, so your photo is never uploaded to a server.",
+      "The 43pdf TNPSC photo preset does the crop and compression for you, in your browser, so your photo is never uploaded to a server.",
     ],
     steps: [
       "Take a clear photo against a plain light background, face straight to the camera.",
@@ -235,7 +235,7 @@ export const GUIDES: Guide[] = [
       },
       {
         q: "Can I also resize my signature?",
-        a: "Yes. Komeshpdf has signature presets, and Document photo studio accepts any custom size.",
+        a: "Yes. 43pdf has signature presets, and Document photo studio accepts any custom size.",
       },
     ],
   },
@@ -248,7 +248,7 @@ export const GUIDES: Guide[] = [
     toolLabel: "Open Indian passport photo",
     intro: [
       "For an Indian passport application, the photograph is one of the most checked parts of the form. Online uploads commonly use a 630 × 810 pixel JPEG, usually under 250 KB, with your face large and clear in the frame.",
-      "You can prepare that photo at home. The Komeshpdf Indian passport photo preset crops and compresses to 630 × 810 in your browser — your photo never leaves your device.",
+      "You can prepare that photo at home. The 43pdf Indian passport photo preset crops and compresses to 630 × 810 in your browser — your photo never leaves your device.",
     ],
     steps: [
       "Stand against a plain white or light background in even daylight. No shadows behind your head.",
@@ -286,7 +286,7 @@ export const GUIDES: Guide[] = [
     toolLabel: "Open PDF to JPG",
     intro: [
       "Some portals accept only JPG images, even when your document is a PDF — a scanned certificate, a hall ticket, or a signed page. Converting PDF to JPG turns every page into its own image that those forms will accept.",
-      "The Komeshpdf PDF to JPG tool does this in your browser. One page downloads directly as a JPG; several pages come together in a ZIP file.",
+      "The 43pdf PDF to JPG tool does this in your browser. One page downloads directly as a JPG; several pages come together in a ZIP file.",
     ],
     steps: [
       "Open the PDF to JPG tool and choose your PDF.",
@@ -324,7 +324,7 @@ export const GUIDES: Guide[] = [
     toolLabel: "Open SSC exam signature",
     intro: [
       "SSC applications ask for a scanned signature, commonly about 4 × 2 cm and under 20 KB. That is a very small file, so a normal phone photo of your signature will almost always be too big and the wrong shape.",
-      "The Komeshpdf SSC exam signature preset crops your signature to about 472 × 157 pixels and compresses it under 20 KB, entirely in your browser.",
+      "The 43pdf SSC exam signature preset crops your signature to about 472 × 157 pixels and compresses it under 20 KB, entirely in your browser.",
     ],
     steps: [
       "Sign with a dark pen on clean white paper, in the same style you will use on exam day.",
@@ -362,7 +362,7 @@ export const GUIDES: Guide[] = [
     toolLabel: "Open Compress image",
     intro: [
       "“File size too large” is the most common upload error on Indian form portals. Your photo may be 3 MB while the form accepts only 50 KB. Reducing the KB size means compressing the image — lowering quality a little and, only if needed, shrinking the pixels.",
-      "The Komeshpdf Compress image tool lets you choose the target size. It works in your browser, so ID photos and signatures are never uploaded.",
+      "The 43pdf Compress image tool lets you choose the target size. It works in your browser, so ID photos and signatures are never uploaded.",
     ],
     steps: [
       "Note the exact KB limit on your form, for example under 50 KB or between 20 and 50 KB.",

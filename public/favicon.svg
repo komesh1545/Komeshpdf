@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="7" fill="#0E6B54"/>
-  <path fill="#F4F0E6" d="M8 6h12l6 6v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/>
-  <path fill="#C46B1A" d="M20 6v6h6z"/>
-  <rect x="10" y="16" width="12" height="2.2" rx="1" fill="#1B2430"/>
-  <rect x="10" y="20.5" width="8" height="2.2" rx="1" fill="#0E6B54"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#D62027"/>
+  <path fill="#FFFFFF" d="M318 110h50l52 52v240a18 18 0 0 1-18 18h-84a18 18 0 0 1-18-18V128a18 18 0 0 1 18-18z"/>
+  <path fill="#FFCDCD" d="M368 110v52h52z"/>
+  <rect x="326" y="250" width="68" height="22" fill="#D62027"/>
+  <rect x="326" y="296" width="46" height="22" fill="#1B2430"/>
+  <text x="48" y="278" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="800" fill="#FFFFFF">43</text>
+  <text x="54" y="388" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="800" fill="#FFFFFF">PDF</text>
 </svg>

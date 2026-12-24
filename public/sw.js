@@ -1,8 +1,8 @@
-/* Komeshpdf service worker.
+/* 43pdf service worker.
    Tools process files on the device; this worker only caches the app
    shell and static assets so the installed app opens fast and offline.
    User files are never uploaded or cached here. */
-const CACHE = "komeshpdf-v1";
+const CACHE = "43pdf-v2";
 const SHELL = ["/", "/manifest.webmanifest", "/favicon.svg", "/icons/icon.svg", "/icons/maskable.svg"];
 
 self.addEventListener("install", (event) => {

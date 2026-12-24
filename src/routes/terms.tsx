@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { InfoPage } from "@/components/site-frame";
 
 export const Route = createFileRoute("/terms")({
-  head: () => ({ meta: [{ title: "Terms · Komeshpdf" }] }),
+  head: () => ({ meta: [{ title: "Terms · 43pdf" }] }),
   component: Terms,
 });
 
@@ -14,7 +14,7 @@ function Terms() {
         guides. Confirm them with the authority that published the form.
       </p>
       <p>
-        Komeshpdf is not a government website and is not affiliated with UIDAI, Protean, Sarathi, SSC, UPSC, NTA or any
+        43pdf is not a government website and is not affiliated with UIDAI, Protean, Sarathi, SSC, UPSC, NTA or any
         examination body.
       </p>
       <p>

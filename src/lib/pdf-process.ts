@@ -120,7 +120,7 @@ export async function mergePdfs(buffers: ArrayBuffer[]): Promise<Uint8Array> {
     const pages = await out.copyPages(src, src.getPageIndices());
     pages.forEach((page) => out.addPage(page));
   }
-  out.setCreator("Komeshpdf");
+  out.setCreator("43pdf");
   return out.save();
 }
 
@@ -148,7 +148,7 @@ export async function pagesPdf(data: ArrayBuffer, indices: number[]): Promise<Ui
   const out = await PDFDocument.create();
   const pages = await out.copyPages(doc, indices);
   pages.forEach((page) => out.addPage(page));
-  out.setCreator("Komeshpdf");
+  out.setCreator("43pdf");
   return out.save();
 }
 
@@ -158,7 +158,7 @@ export async function rotatePdf(data: ArrayBuffer, delta: number): Promise<Uint8
   for (const page of doc.getPages()) {
     page.setRotation(degrees((page.getRotation().angle + delta) % 360));
   }
-  doc.setCreator("Komeshpdf");
+  doc.setCreator("43pdf");
   return doc.save();
 }
 
@@ -216,7 +216,7 @@ export async function stampPdf(
       });
     }
   });
-  doc.setCreator("Komeshpdf");
+  doc.setCreator("43pdf");
   return doc.save();
 }
 
@@ -240,7 +240,7 @@ export async function compressPdf(
       const dest = out.addPage([base.width, base.height]);
       dest.drawImage(img, { x: 0, y: 0, width: base.width, height: base.height });
     }
-    out.setCreator("Komeshpdf");
+    out.setCreator("43pdf");
     return out.save();
   } finally {
     await pdf.destroy();
@@ -293,7 +293,7 @@ export async function imagesToPdf(files: File[], mode: "a4" | "original"): Promi
       page.drawImage(img, { x: (pageW - w) / 2, y: (pageH - h) / 2, width: w, height: h });
     }
   }
-  doc.setCreator("Komeshpdf");
+  doc.setCreator("43pdf");
   return doc.save();
 }
 
@@ -336,7 +336,7 @@ export async function exportEditedPdf(opts: {
     out.setCreator("");
     out.setProducer("");
   } else {
-    out.setCreator("Komeshpdf");
+    out.setCreator("43pdf");
   }
   const bytes = await out.save();
   if (!opts.pageNumbers && !opts.watermark.trim() && !opts.header.trim()) return bytes;

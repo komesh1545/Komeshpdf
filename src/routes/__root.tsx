@@ -9,7 +9,7 @@ import "@fontsource/fraunces/600.css";
 import "@fontsource/fraunces/700.css";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "Komeshpdf";
+const APP_NAME = "43pdf";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -22,7 +22,7 @@ export const Route = createRootRoute({
         content:
           "Resize Indian document photos and edit, compress, and convert PDFs in your browser. Files stay on your device.",
       },
-      { name: "theme-color", content: "#0e6b54" },
+      { name: "theme-color", content: "#d62027" },
       { name: "mobile-web-app-capable", content: "yes" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
       { name: "apple-mobile-web-app-title", content: APP_NAME },

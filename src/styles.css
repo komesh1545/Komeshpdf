@@ -3,15 +3,15 @@
 @theme {
   --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
-  --color-bg: #f4f0e6;
-  --color-surface: #fffcf6;
+  --color-bg: #fff7f5;
+  --color-surface: #ffffff;
   --color-ink: #1b2430;
   --color-muted: #4e5864;
-  --color-line: #e4d9c8;
-  --color-primary: #0e6b54;
-  --color-primary-ink: #f4fbf7;
-  --color-accent: #c46b1a;
-  --color-accent-soft: #f8ead7;
+  --color-line: #f0d9d7;
+  --color-primary: #d62027;
+  --color-primary-ink: #ffffff;
+  --color-accent: #1b2430;
+  --color-accent-soft: #ffe3e1;
   --color-danger: #9c341c;
 }
 

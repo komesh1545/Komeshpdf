@@ -7,7 +7,7 @@ type BeforeInstallPromptEvent = Event & {
 };
 
 /**
- * Shows an "Install app" button only when the browser says Komeshpdf can
+ * Shows an "Install app" button only when the browser says 43pdf can
  * be installed (and it is not already running as the installed app).
  */
 export function InstallAppButton() {
