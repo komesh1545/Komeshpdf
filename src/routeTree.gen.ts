@@ -14,6 +14,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as AppIconSizeRouteImport } from './routes/app-icon.$size'
 import { Route as GuidesIndexRouteImport } from './routes/guides.index'
 import { Route as GuidesGuideIdRouteImport } from './routes/guides.$guideId'
 import { Route as ToolsToolIdRouteImport } from './routes/tools.$toolId'
@@ -43,6 +44,11 @@ const TermsRoute = TermsRouteImport.update({
   path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AppIconSizeRoute = AppIconSizeRouteImport.update({
+  id: '/app-icon/$size',
+  path: '/app-icon/$size',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const GuidesIndexRoute = GuidesIndexRouteImport.update({
   id: '/guides/',
   path: '/guides/',
@@ -65,6 +71,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
+  '/app-icon/$size': typeof AppIconSizeRoute
   '/guides/$guideId': typeof GuidesGuideIdRoute
   '/tools/$toolId': typeof ToolsToolIdRoute
   '/guides/': typeof GuidesIndexRoute
@@ -75,6 +82,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
+  '/app-icon/$size': typeof AppIconSizeRoute
   '/guides/$guideId': typeof GuidesGuideIdRoute
   '/tools/$toolId': typeof ToolsToolIdRoute
   '/guides': typeof GuidesIndexRoute
@@ -86,6 +94,7 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
+  '/app-icon/$size': typeof AppIconSizeRoute
   '/guides/$guideId': typeof GuidesGuideIdRoute
   '/tools/$toolId': typeof ToolsToolIdRoute
   '/guides/': typeof GuidesIndexRoute
@@ -98,6 +107,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/privacy'
     | '/terms'
+    | '/app-icon/$size'
     | '/guides/$guideId'
     | '/tools/$toolId'
     | '/guides/'
@@ -108,6 +118,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/privacy'
     | '/terms'
+    | '/app-icon/$size'
     | '/guides/$guideId'
     | '/tools/$toolId'
     | '/guides'
@@ -118,6 +129,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/privacy'
     | '/terms'
+    | '/app-icon/$size'
     | '/guides/$guideId'
     | '/tools/$toolId'
     | '/guides/'
@@ -129,6 +141,7 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   PrivacyRoute: typeof PrivacyRoute
   TermsRoute: typeof TermsRoute
+  AppIconSizeRoute: typeof AppIconSizeRoute
   GuidesGuideIdRoute: typeof GuidesGuideIdRoute
   ToolsToolIdRoute: typeof ToolsToolIdRoute
   GuidesIndexRoute: typeof GuidesIndexRoute
@@ -171,6 +184,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/app-icon/$size': {
+      id: '/app-icon/$size'
+      path: '/app-icon/$size'
+      fullPath: '/app-icon/$size'
+      preLoaderRoute: typeof AppIconSizeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/guides/': {
       id: '/guides/'
       path: '/guides'
@@ -201,6 +221,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   PrivacyRoute: PrivacyRoute,
   TermsRoute: TermsRoute,
+  AppIconSizeRoute: AppIconSizeRoute,
   GuidesGuideIdRoute: GuidesGuideIdRoute,
   ToolsToolIdRoute: ToolsToolIdRoute,
   GuidesIndexRoute: GuidesIndexRoute,

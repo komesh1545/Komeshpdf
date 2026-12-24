@@ -2,8 +2,8 @@
    Tools process files on the device; this worker only caches the app
    shell and static assets so the installed app opens fast and offline.
    User files are never uploaded or cached here. */
-const CACHE = "43pdf-v2";
-const SHELL = ["/", "/manifest.webmanifest", "/favicon.svg", "/icons/icon.svg", "/icons/maskable.svg"];
+const CACHE = "43pdf-v3";
+const SHELL = ["/", "/manifest.webmanifest", "/favicon.svg", "/app-icon/192", "/app-icon/512"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

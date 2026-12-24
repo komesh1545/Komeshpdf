@@ -35,7 +35,7 @@ export function ToolBrowser() {
     <div>
       {/* Simple hero */}
       <section className="pt-8 text-center sm:pt-12">
-        <img src="/icons/icon.svg" alt="43pdf logo" className="mx-auto size-20 rounded-[20px] shadow-sm" />
+        <img src="/app-icon/192" alt="43pdf logo" className="mx-auto size-20 rounded-[20px] shadow-sm" />
         <h1 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
           43 tools. <span className="text-primary">One simple app.</span>
         </h1>
