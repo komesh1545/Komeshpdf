@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.pdf43.twa",
+        "sha256_cert_fingerprints": ["E4:FA:8B:08:AF:61:D8:02:1D:13:22:8B:95:24:C5:22:DF:18:6E:A9:69:77:3C:13:EF:C9:B4:D4:AE:96:30:31"]
+      }
+    }]
