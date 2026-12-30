@@ -15,7 +15,7 @@ export function SiteFrame({ children }: { children: ReactNode }) {
       <header className="sticky top-0 z-20 border-b border-line bg-bg">
         <div className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
           <Link to="/" className="inline-flex h-11 items-center gap-2">
-            <img src="/app-icon/192" alt="" className="size-10 rounded-[10px]" />
+            <img src="/app-icon/192?v=2" alt="" className="size-10 rounded-[10px]" />
             <span className="text-2xl font-extrabold tracking-tight">
               43<span className="text-primary">pdf</span>
             </span>

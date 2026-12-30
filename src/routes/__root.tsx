@@ -33,10 +33,10 @@ export const Route = createRootRoute({
       },
     ],
     links: [
-      { rel: "icon", type: "image/png", href: "/app-icon/192" },
+      { rel: "icon", type: "image/png", href: "/app-icon/192?v=2" },
       { rel: "stylesheet", href: appCss },
       { rel: "manifest", href: "/manifest.webmanifest" },
-      { rel: "apple-touch-icon", href: "/app-icon/192" },
+      { rel: "apple-touch-icon", href: "/app-icon/192?v=2" },
     ],
   }),
   component: RootComponent,

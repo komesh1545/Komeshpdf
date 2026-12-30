@@ -80,6 +80,12 @@ function howToSteps(tool: Tool): string[] {
             "Download the A4 PDF it creates.",
             "Open the PDF and check paragraphs and pictures before sending it.",
           ];
+    case "reader":
+      return [
+        "Choose your PDF, Word .docx, PowerPoint .pptx or text file in the reader above.",
+        "For a PDF, use the page buttons or type a page number, and zoom with + and −.",
+        "For a document, change the text size with A− and A+, or copy the full text.",
+      ];
     case "pdf":
       return [
         `Choose your ${tool.pdfOp === "img2pdf" ? "photos or scans" : "PDF"} in the tool above.`,
@@ -106,6 +112,8 @@ function limitsText(tool: Tool): string {
       return tool.officeOp === "pdf2word"
         ? "Text is copied into a .docx in reading order. Columns, tables and exact layout are simplified, and scanned pages can be inserted as pictures."
         : "The output is an A4 PDF. Paragraphs and pictures are placed on the page, but fonts, tables and headers are not copied exactly.";
+    case "reader":
+      return "PDF pages are shown exactly as they look, with page navigation and zoom. Word .docx, .odt, PowerPoint .pptx, .txt, .md, .csv and .rtf files show text (and Word pictures) in reading order; exact fonts and layout are simplified. Old .doc files should first be saved as .docx.";
     case "pdf":
       return tool.note ?? "The result downloads as a new file; your original is never changed. Very large PDFs may take a few seconds on older phones.";
   }

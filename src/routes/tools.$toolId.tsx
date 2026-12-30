@@ -4,6 +4,7 @@ import { ImageWorkspace } from "@/components/image-workspace";
 import { OfficeWorkspace } from "@/components/office-workspace";
 import { PdfEditor } from "@/components/pdf-editor";
 import { PdfQuick } from "@/components/pdf-quick";
+import { DocumentReader } from "@/components/document-reader";
 import { SiteFrame } from "@/components/site-frame";
 import { ToolIcon } from "@/components/tool-icon";
 import { ToolInfo } from "@/components/tool-info";
@@ -56,6 +57,7 @@ function ToolPage() {
           {tool.kind === "pdf" ? <PdfQuick tool={tool} /> : null}
           {tool.kind === "editor" ? <PdfEditor /> : null}
           {tool.kind === "office" ? <OfficeWorkspace tool={tool} /> : null}
+          {tool.kind === "reader" ? <DocumentReader /> : null}
         </div>
         <ToolInfo tool={tool} />
         <AdSlot placement="tool" />

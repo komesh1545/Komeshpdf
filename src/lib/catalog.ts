@@ -21,7 +21,8 @@ export type IconName =
   | "scaling"
   | "fileOut"
   | "fileIn"
-  | "imageDown";
+  | "imageDown"
+  | "book";
 
 export type DocSpec = {
   width: number;
@@ -52,7 +53,7 @@ export type Tool = {
   note?: string;
   aliases?: string;
   category: "Documents" | "PDF" | "Images";
-  kind: "image-preset" | "image-custom" | "pdf" | "editor" | "office";
+  kind: "image-preset" | "image-custom" | "pdf" | "editor" | "office" | "reader";
   icon: IconName;
   spec?: DocSpec;
   customMode?: "compress" | "convert" | "resize" | "studio";
@@ -149,6 +150,16 @@ export const TOOLS: Tool[] = [
   sign("railway-signature", "Railway exam signature", "A small strip. Keep the whole signature inside.", 140, 60, 20, "rrb signature"),
   sign("upsc-signature", "UPSC signature", "A wide scan, often under 30 KB.", 350, 150, 30, "upsc signature"),
 
+  {
+    id: "pdf-reader",
+    name: "PDF & document reader",
+    blurb: "Read a PDF, Word, PowerPoint or text file right here — page by page, with zoom.",
+    note: "Word and PowerPoint files show their text and pictures in reading order. Old .doc files need Save as .docx first.",
+    aliases: "read open viewer docx word pptx odt txt document reader",
+    category: "PDF",
+    kind: "reader",
+    icon: "book",
+  },
   {
     id: "pdf-editor",
     name: "PDF editor",

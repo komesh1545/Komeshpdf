@@ -13,6 +13,7 @@ const IMPORTANT = [
   { id: "pdf-editor", label: "Edit PDF", sub: "Arrange pages" },
   { id: "jpg-to-pdf", label: "Image to PDF", sub: "Photo → PDF" },
   { id: "pdf-to-word", label: "PDF to Word", sub: "Convert to DOCX" },
+  { id: "pdf-reader", label: "Read PDF & Docs", sub: "PDF · Word · text" },
 ] as const;
 
 const CHIPS = ["All", "Documents", "PDF", "Images"] as const;
@@ -35,7 +36,7 @@ export function ToolBrowser() {
     <div>
       {/* Simple hero */}
       <section className="pt-8 text-center sm:pt-12">
-        <img src="/app-icon/192" alt="43pdf logo" className="mx-auto size-20 rounded-[20px] shadow-sm" />
+        <img src="/app-icon/192?v=2" alt="43pdf logo" className="mx-auto size-20 rounded-[20px] shadow-sm" />
         <h1 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
           43 tools. <span className="text-primary">One simple app.</span>
         </h1>
@@ -178,7 +179,7 @@ export function ToolBrowser() {
             your form. 43pdf is not a government website.
           </Faq>
           <Faq q="Is it really free?">
-            Yes. All 43 tools are free, with no sign-up and no watermark.
+            Yes. All tools are free, with no sign-up and no watermark.
           </Faq>
         </div>
       </section>

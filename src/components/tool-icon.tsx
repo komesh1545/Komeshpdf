@@ -1,5 +1,6 @@
 import {
   ArrowLeftRight,
+  BookOpen,
   Car,
   Copy,
   FileInput,
@@ -50,6 +51,7 @@ const ICONS: Record<IconName, LucideIcon> = {
   fileOut: FileOutput,
   fileIn: FileInput,
   imageDown: ImageDown,
+  book: BookOpen,
 };
 
 export function ToolIcon({ name, className }: { name: IconName; className?: string }) {
