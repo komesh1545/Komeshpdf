@@ -1,3 +1,1 @@
-{
-  "installCommand": "npm install --omit=dev --no-audit --no-fund"
-}
+{"headers":[{"headers":[{"key":"Cache-Control","value":"no-cache, no-store, must-revalidate"},{"key":"Service-Worker-Allowed","value":"/"}],"source":"/sw.js"},{"headers":[{"key":"Cache-Control","value":"no-cache, must-revalidate"}],"source":"/manifest.webmanifest"}],"installCommand":"npm install --omit=dev --no-audit --no-fund"}

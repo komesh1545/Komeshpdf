@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
 import { AuthProvider } from "@/lib/auth/provider";
+import { recoverFromStaleChunk } from "@/lib/chunk-recovery";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import "@fontsource/outfit/400.css";
 import "@fontsource/outfit/500.css";
@@ -44,11 +45,34 @@ export const Route = createRootRoute({
 
 function RootComponent() {
   useEffect(() => {
+    // A lazy chunk from a previous deploy 404s after an update:
+    // clear caches and reload once onto the fresh version.
+    const onPreloadError = (event: Event) => {
+      event.preventDefault();
+      void recoverFromStaleChunk();
+    };
+    window.addEventListener("vite:preloadError", onPreloadError);
+
     if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("/sw.js").catch(() => {
-        // The site works without the worker; it only adds offline support.
+      const hadController = Boolean(navigator.serviceWorker.controller);
+      let reloading = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        // New worker took over after a deploy: reload once so the page
+        // and its chunks come from the same version. Skip on first
+        // install (no previous controller) to avoid a pointless reload.
+        if (!hadController || reloading) return;
+        reloading = true;
+        window.location.reload();
       });
+      navigator.serviceWorker
+        .register("/sw.js", { updateViaCache: "none" })
+        .then((registration) => registration.update())
+        .catch(() => {
+          // The site works without the worker; it only adds offline support.
+        });
     }
+
+    return () => window.removeEventListener("vite:preloadError", onPreloadError);
   }, []);
 
   return (
